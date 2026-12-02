@@ -75,6 +75,13 @@
       "TITLE": "Pokedex",
       "STACK": "API REST | JavaScript | HTML | CSS",
       "DESCRIPTION": "Application Pokédex qui récupère toutes les données des Pokémon via l'API REST PokeAPI. Inclut une fonction de recherche et des informations détaillées sur chaque Pokémon."
+    },
+    "READ_CASE_STUDY": "Lire l’étude de cas",
+    "PROJECT_ACRONYC": {
+      "TITLE": "ACRONYC",
+      "STACK": "n8n | JavaScript | Google Sheets | Claude API",
+      "DESCRIPTION": "Prototype de processus éditorial pour un livre d’acroyoga. Il associe structure des pages, références françaises validées, JavaScript sur mesure et API d’IA, puis remet les brouillons dans un tableau de relecture humaine. L’étude de cas présente la conception, un exemple synthétique et les limites actuelles.",
+      "URL": "https://it.robin4consulting.com/fr/case-studies/acronyc"
     }
   },
   "CONTACT": {

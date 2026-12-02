@@ -22,6 +22,14 @@ export class ProjectsAreaComponent {
       ctaKey: 'PROJECTS.VISIT_SITE'
     },
     {
+      titleKey: 'PROJECTS.PROJECT_ACRONYC.TITLE',
+      stackKey: 'PROJECTS.PROJECT_ACRONYC.STACK',
+      descriptionKey: 'PROJECTS.PROJECT_ACRONYC.DESCRIPTION',
+      projectUrlKey: 'PROJECTS.PROJECT_ACRONYC.URL',
+      prevImageUrl: 'assets/img/preview_acronyc.png',
+      ctaKey: 'PROJECTS.READ_CASE_STUDY'
+    },
+    {
       titleKey: 'PROJECTS.PROJECT_ROBIN4CONSULTING.TITLE',
       stackKey: 'PROJECTS.PROJECT_ROBIN4CONSULTING.STACK',
       descriptionKey: 'PROJECTS.PROJECT_ROBIN4CONSULTING.DESCRIPTION',
