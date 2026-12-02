@@ -16,6 +16,7 @@ export class SkillGridComponent {
     { name: 'Node.js', icon: 'assets/icons/nodejs_white.svg' },
     { name: 'Python', icon: 'assets/icons/python_white.svg' },
     { name: 'Odoo', icon: 'assets/icons/odoo_white.svg' },
+    { name: 'n8n', icon: 'assets/icons/n8n_white.svg' },
     { name: 'PostgreSQL', icon: 'assets/icons/postgresql_white.svg' },
     { name: 'Firebase', icon: 'assets/icons/firebase_white.svg' },
     { name: 'REST API', icon: 'assets/icons/rest-api_white.svg' },
